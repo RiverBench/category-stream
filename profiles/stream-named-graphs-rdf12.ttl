@@ -6,15 +6,15 @@
 @prefix sh:      <http://www.w3.org/ns/shacl#> .
 @prefix stax:    <https://w3id.org/stax/ontology#> .
 
-:stream-ts-named-graphs-rdfstar
+:stream-named-graphs-rdf12
     a dcat:DatasetSeries, rb:Profile ;
-    dcterms:identifier "stream-ts-named-graphs-rdfstar" ;
-    dcterms:title "Streaming timestamped named graphs (RDF-star)"@en ;
-    dcterms:description "Streaming timestamped named graphs (with RDF-star)"@en ;
-    rb:isSupersetOfProfile :stream-ts-named-graphs ;
+    dcterms:identifier "stream-named-graphs-rdf12" ;
+    dcterms:title "Streaming named graphs (RDF 1.2)"@en ;
+    dcterms:description "Streaming named graphs (with RDF 1.2)"@en ;
+    rb:isSupersetOfProfile :stream-named-graphs, :stream-ts-named-graphs-rdf12 ;
     rb:hasDatasetShape [
         sh:targetClass rb:Dataset ;
-        sh:property lib:propTimestampedNamedGraphStream, lib:propRdfStar ;
+        sh:property lib:propNamedGraphStream, lib:propRdf12 ;
     ] ;
     rb:hasDistributionShape lib:nodeStreamDistribution
 .
